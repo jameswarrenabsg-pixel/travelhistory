@@ -7,6 +7,7 @@
     "dev": "vite",
     "start": "vite",
     "build": "tsc && vite build",
+    "deploy": "npm run build -- --base=/travelhistory/ && mkdir -p /Library/WebServer/Documents/travelhistory && cp -R dist/. /Library/WebServer/Documents/travelhistory/",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
